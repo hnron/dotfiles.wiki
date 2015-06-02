@@ -1,6 +1,5 @@
 # dotfileをgitで管理する。
 
----
 ## dotfileを管理するためのディレクトリを作成する。
 ```
 mkdir ~/dotfiles
@@ -10,7 +9,6 @@ ln -s ~/dotfiles/_vimrc ~/.vimrc
 ln -s ~/dotfiles/_gvimrc ~/.gvimrc
 ```
 
----
 ## ローカルリポジトリの作成
 ```
 # cd ~/dotfiles
