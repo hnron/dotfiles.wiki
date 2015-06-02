@@ -46,6 +46,17 @@ syntax on
 * 更新する場合は
   - :BundleInstall!
 
+## gitignoreの管理
+`# vim ~/dotfiles/.gitignore`
+１行追加
+`/vimfiles/bundle/`
+後はリモートホストに保存する
+```
+git add .
+git commit -m "add gitignore"
+git push origin master
+```
+
 ## 参考サイト
 * [脱初心者を目指すVimmerにオススメしたいVimプラグインや.vimrcの設定](http://qiita.com/jnchito/items/5141b3b01bced9f7f48f)
 * [そろそろしっかりvimを使う。dotfilesのgithub管理とvundleの導入](http://holypp.hatenablog.com/entry/20110515/1305443997)
