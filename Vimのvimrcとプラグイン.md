@@ -1,8 +1,8 @@
 # vimのプラグインとdotfileをgitで管理する。
 
 ---
-## gitで管理用のファイルの追加
-* dotfile用の管理ファイルを作成する
+## gitで管理するためのファイルを作成する。
+* dotfile用の管理ファイルを作成する。
   - `# mkdir ~/dotfiles`
   - このファイルに ".vimrc" を移動させる。
   - commit
