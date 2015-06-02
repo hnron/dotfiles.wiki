@@ -57,6 +57,20 @@ git commit -m "add gitignore"
 git push origin master
 ```
 
+## 新しいプラグインを追加する場合
+* `NeoBundle`がずらずらと書かれている下の行に
+```
+...
+NeoBundleFetch 'Shougo/neobundle.vim'
+NeoBundle 'Shougo/vimproc'
+" インデントに色を付けて見やすくする
+NeoBundle 'nathanaelkane/vim-indent-guides'
+" vimを立ち上げたときに、自動的にvim-indent-guidesをオンにする
+let g:indent_guides_enable_on_vim_startup = 1
+...
+```
+* こんな感じで追記
+
 ## 参考サイト
 * [脱初心者を目指すVimmerにオススメしたいVimプラグインや.vimrcの設定](http://qiita.com/jnchito/items/5141b3b01bced9f7f48f)
 * [そろそろしっかりvimを使う。dotfilesのgithub管理とvundleの導入](http://holypp.hatenablog.com/entry/20110515/1305443997)
