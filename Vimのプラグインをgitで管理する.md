@@ -1,32 +1,25 @@
 # vimのプラグインとdotfileをgitで管理する。
 
----
-## gitで管理するためのファイルを作成する。
-* dotfile用の管理ファイルを作成する。
-  - `# mkdir ~/dotfiles`
-  - このファイルに ".vimrc" を移動させる。
-  - commit
-
----
-## ﾌﾟﾗｷﾞﾝ管理用のファイルを作成する
-* dotfiles内にvim用ファイルを作成
+## gitでプラグインを管理するためのファイルを作成する。
+* ditfiles内にvim用ファイルを作成
   - `# mkdir -p ~/dotfiles/_vim/bundle`
-* プラギンををclone
+* プラグインをclone
   - `# cd ~/dotfiles/_vim/bundle`
-  - ﾌﾟﾗｷﾞﾝ管理ﾌﾟﾗｷﾞﾝをclone
+  - プラグインを管理できるNeoBundleをclone
   - `# git clone https://github.com/Shougo/neobundle.vim`
-  - 非同期でﾌﾟﾗｷﾞﾝをアップデートとかできるようにするﾌﾟﾗｷﾞﾝ
+  - 非同期でプラグイン等をアップデートとかできるようにするやつ
   - `# git clone https://github.com/Shougo/vimproc`
 
-## ﾌﾟﾗｷﾞﾝ用にvimrcを編集
+## プラグインを追加するためにvimrcを編集
 * `~/dotfiles/_vimrc`を編集
-" プラギン設定
+```
+" Plugin Setting
 filetype off
 if has('vim_starting')
     set runtimepath+=~/.vim/bundle/neobundle.vim
     call neobundle#begin(expand('~/.vim/bundle/'))
 endif
-" プラギン
+" Plugins
 NeoBundleFetch 'Shougo/neobundle.vim'
 NeoBundle 'Shougo/vimproc'
 
@@ -35,10 +28,17 @@ call neobundle#end()
 filetype plugin indent on
 filetype indent on
 syntax on
+```
 
-* でcommitしとく
+* 変更をcommitしておく
+```
+# git add .
+# git commit -m "NeoBundleを追加"
+# git push origin master
+```
 
-## 後はln-sでdotfilesの中身をモノホンのところにｳｪｲｿｲﾔ
+## vimファイルを~/.vimにシンボリックリンクする
+`# ln -s ~/dotfile/_vim ~/.vim
 
 ## vimを起動して:BundleInstallで自動インストール
 * vimを起動し、コマンドを打つと、自動でインストールされる
